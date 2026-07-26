@@ -42,7 +42,7 @@ Lingua Bridge is a modern and responsive language translation web application bu
 Clone the repository
 
 ```bash
-git clone https://github.com/your-username/lingua-bridge.git
+[git clone https://github.com/your-username/lingua-bridge.git](https://github.com/Chandrasekhar0707/ai-language-translator)
 ```
 
 Go to the project directory
